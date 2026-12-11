@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#020617"/><stop offset=".5" stop-color="#101B46"/><stop offset="1" stop-color="#25134A"/></linearGradient><radialGradient id="n"><stop stop-color="#67E8F9" stop-opacity=".4"/><stop offset="1" stop-color="#67E8F9" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="150" rx="18" fill="url(#g)"/><ellipse cx="950" cy="80" rx="300" ry="130" fill="url(#n)"/><g fill="none" stroke="#67E8F9" opacity=".45"><ellipse cx="1020" cy="75" rx="190" ry="44" transform="rotate(-16 1020 75)"/><ellipse cx="1020" cy="75" rx="230" ry="62" transform="rotate(-16 1020 75)"/></g><circle cx="1020" cy="75" r="33" fill="#67E8F9" opacity=".15"/><circle cx="1020" cy="75" r="24" fill="none" stroke="#67E8F9" opacity=".7"/><g fill="#E0F2FE" opacity=".75"><circle cx="80" cy="28" r="2"/><circle cx="230" cy="110" r="1.5"/><circle cx="420" cy="24" r="1.5"/><circle cx="760" cy="120" r="2"/><circle cx="1120" cy="25" r="1.5"/></g><text x="62" y="76" fill="#F8FAFC" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" letter-spacing="2">SELECTED MISSIONS</text><text x="64" y="108" fill="#67E8F9" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="4">BUILDING IDEAS INTO REALITY</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22D3EE"/><stop offset=".55" stop-color="#6366F1"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B14"/><stop offset="1" stop-color="#10152A"/></linearGradient>
+ <pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#94A3B8" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="150" rx="16" fill="url(#bg)"/><rect width="1200" height="150" rx="16" fill="url(#p)"/>
+<path d="M0 126H1200" stroke="#334155" stroke-opacity=".55"/>
+<path d="M0 126H360" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round">
+ <animate attributeName="stroke-dasharray" values="0 1200;360 840;0 1200" dur="7s" repeatCount="indefinite"/>
+</path>
+<circle cx="1080" cy="74" r="34" fill="none" stroke="url(#g)" stroke-opacity=".7"><animate attributeName="r" values="26;43;26" dur="4.4s" repeatCount="indefinite"/></circle>
+<circle cx="1080" cy="74" r="7" fill="#22D3EE"><animate attributeName="opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="1000" cy="34" r="2.5" fill="#A78BFA"><animate attributeName="cy" values="34;48;34" dur="3.7s" repeatCount="indefinite"/></circle>
+<circle cx="1152" cy="112" r="2" fill="#22D3EE"><animate attributeName="opacity" values="1;.2;1" dur="2.1s" repeatCount="indefinite"/></circle>
+<text x="48" y="58" fill="#67E8F9" font-family="monospace" font-size="14" letter-spacing="3">03 / PROJECTS</text>
+<text x="48" y="96" fill="#F8FAFC" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" letter-spacing="1">SELECTED WORK & EXPERIMENTS</text>
+</svg>
