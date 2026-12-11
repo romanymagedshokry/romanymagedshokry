@@ -1,103 +1,79 @@
-<div align="center">
+<div align="center"><!-- Replace the banner URL with your uploaded GitHub repository image when ready. -->
+<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:0B1220,50:102A43,100:075985&text=ROMANY%20MAGED&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=SOFTWARE%20DEVELOPMENT%20%7C%20AI%20%7C%20DATA%20SCIENCE&descAlignY=67&descSize=15" width="100%" alt="Romany Maged profile banner"/>
+<a href="https://romanymaged12.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://github.com/romanymagedshokry">
+  <img src="https://img.shields.io/badge/GITHUB-Follow-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>Computer Science Student · Sphinx University
 
-# Romany Maged
+I build practical software projects and explore how AI and data can solve real-world problems.
+</div>01 / PROFILE
+Hi, I'm Romany Maged.
 
-### Software Developer | AI & Machine Learning Enthusiast
+I'm a Computer Science student focused on developing my skills through hands-on projects. My interests include software development, artificial intelligence, machine learning, and data analysis. I also have an interest in cybersecurity and network security.
+- Building and documenting practical applications.
+- Exploring machine learning workflows and data-driven solutions.
+- Improving my programming, problem-solving, and software engineering skills.
+- Interested in collaborating on meaningful technology projects.
+02 / TECHNOLOGIES
+<div align="center">Languages & Web
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" alt="Python, C++, JavaScript, HTML and CSS"/>Data & Machine Learning
+<img src="https://skillicons.dev/icons?i=numpy,sklearn" alt="Data and machine learning tools"/>
+<br/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,figma,linux" alt="Git, GitHub, VS Code, MySQL, Figma and Linux"/></div>03 / SELECTED WORK
+<table>
+<tr>
+<td width="50%" valign="top">⛽ Gas Station Queue Optimization
+A discrete-event simulation that models vehicle arrivals, FCFS queues, service times, and pump capacity to evaluate waiting time and resource utilization.
 
-Computer Science Student at **Sphinx University**
+Built with
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://romanymaged12.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/romanymagedshokry)
+Python Flask JavaScript Simulation
 
-*Building practical software solutions and exploring intelligent technologies.*
+↗ Explore repository
+</td>
+<td width="50%" valign="top">🧠 Nabd — AI for Medical Education
+An AI-powered educational platform designed to help medical students strengthen clinical reasoning.
 
-</div>
+Focus
 
----
+Artificial Intelligence Medical Education
 
-## About Me
-
-I'm a Computer Science student interested in software development, artificial intelligence, and data science. I enjoy turning ideas into practical projects, learning new technologies, and improving through hands-on work.
-
-- Focus areas: Software Development, AI & Machine Learning, and Data Analysis.
-- Interested in Cybersecurity and Network Security.
-- Currently building projects and strengthening my engineering fundamentals.
-
-## Tech Stack
-
-**Programming & Web**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Data & Machine Learning**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
----
-
-## Featured Projects
-
-### 01. Gas Station Queue Optimization
-A discrete-event simulation project that models vehicle arrivals, FCFS queues, service times, and pump capacity to analyze waiting time and resource utilization.
-
-**Technologies:** Python · Flask · JavaScript · Discrete-Event Simulation
-
-[View Repository](https://github.com/romanymagedshokry/Gas-Station-Queue-Optimization)
-
-### 02. Nabd — AI for Medical Education
-An AI-powered learning platform designed to help medical students develop clinical reasoning.
-
-[View Repository](https://github.com/roma7176/Napd)
-
-### 03. Personal Portfolio
-A personal website showcasing projects, technical skills, certificates, and design work.
-
-**Technologies:** HTML · CSS · JavaScript
-
-[Live Website](https://romanymaged12.vercel.app/) · [View Repository](https://github.com/romanymagedshokry/romany_maged12)
-
-### 04. California House Price Prediction
+↗ Explore repository
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">🏠 California House Price Prediction
 A machine-learning project focused on predicting California housing prices through an interactive application.
 
-**Technologies:** Python · Scikit-learn · Streamlit
+Built with
 
-[View Repository](https://github.com/habibaalamir-ai/House-Price-Prediction-)
+Python Scikit-learn Streamlit
 
----
+↗ Explore repository
+</td>
+<td width="50%" valign="top">🌐 Personal Portfolio
+A personal website presenting projects, technical skills, certificates, and design work.
 
-## GitHub Stats
+Built with
 
-<div align="center">
+HTML CSS JavaScript
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=romanymagedshokry&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=romanymagedshokry&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+↗ Live website · ↗ Source code
+</td>
+</tr>
+</table>04 / GITHUB ACTIVITY
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=romanymagedshokry&show_icons=true&hide_border=true&bg_color=0B1220&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=romanymagedshokry&layout=compact&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1" alt="Most used languages"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=romanymagedshokry&hide_border=true&background=0B1220&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub contribution streak"/></div>05 / LET'S CONNECT
+<div align="center"><a href="https://romanymaged12.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/romanymagedshokry"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-</div>
 
----
 
-## Connect
-
-- **Portfolio:** https://romanymaged12.vercel.app/
-- **GitHub:** https://github.com/romanymagedshokry
-
-<div align="center">
-
-*Always learning. Always building. Always improving.*
-
+Always learning. Always building. Always improving.
 </div>
