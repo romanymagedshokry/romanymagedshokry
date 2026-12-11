@@ -92,6 +92,8 @@ Python · Flask · JavaScript
 
 <a href="https://gas-station-queue-optimization-flas.vercel.app/"><img src="https://img.shields.io/badge/🚀%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=vercel&logoColor=020617" alt="Live Demo" /></a>
 
+<a href="https://github.com/romanymagedshokry/Gas-Station-Queue-Optimization">SOURCE CODE ↗</a>
+
 </td>
 <td width="50%" valign="top">
 
@@ -102,6 +104,8 @@ An interactive machine-learning application for exploring California housing dat
 Python · Pandas · Scikit-learn · Streamlit
 
 <a href="https://housepricepred12.streamlit.app/"><img src="https://img.shields.io/badge/🏠%20LIVE%20APP-06B6D4?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live App" /></a>
+
+<a href="https://github.com/habibaalamir-ai/House-Price-Prediction-">SOURCE CODE ↗</a>
 
 </td>
 </tr>
@@ -116,6 +120,8 @@ HTML · CSS · JavaScript
 
 <a href="https://abtsama-aldntal.netlify.app/"><img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo" /></a>
 
+<a href="https://github.com/romanymagedshokry/abtsama_aldntal">SOURCE CODE ↗</a>
+
 </td>
 <td width="50%" valign="top">
 
@@ -126,6 +132,8 @@ A responsive restaurant website with elegant food-menu sections and a clean, use
 HTML · CSS · JavaScript
 
 <a href="https://foodieheaven1.netlify.app/"><img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo" /></a>
+
+<a href="https://github.com/">SOURCE CODE ↗</a>
 
 </td>
 </tr>
