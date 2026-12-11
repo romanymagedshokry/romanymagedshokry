@@ -1,223 +1,191 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/main/assets/portfolio-banner.svg" width="100%" alt="Romany Maged — animated portfolio banner" />
+<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/main/assets/portfolio-banner.svg" width="100%" alt="Romany Maged — portfolio banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=19&duration=2600&pause=850&color=22D3EE&center=true&vCenter=true&width=850&lines=AI+MODEL+ENGINEERING;CYBERSECURITY+%26+CLOUD+SECURITY;SOFTWARE+DEVELOPMENT;DATA+ANALYTICS+%26+VISUALIZATION;BUILDING+IDEAS+INTO+USEFUL+TECHNOLOGY" alt="Animated roles" />
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=18&duration=2400&pause=700&color=22D3EE&center=true&vCenter=true&width=820&lines=AI+MODEL+ENGINEERING;CYBERSECURITY+%26+CLOUD+SECURITY;SOFTWARE+DEVELOPMENT;DATA+ANALYTICS+%26+VISUALIZATION;TURNING+IDEAS+INTO+USEFUL+TECHNOLOGY" alt="Animated role titles" />
 
-<p>
-  <a href="https://romanymaged12.vercel.app/"><strong>PORTFOLIO</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/romany-maged-387081284/">LINKEDIN</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.behance.net/romanymaged">BEHANCE</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/romany_maged12/">INSTAGRAM</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:romanymagedshokry@gmail.com">EMAIL</a>
+<br/>
+
+<a href="https://romanymaged12.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-050508?style=for-the-badge&logo=vercel&logoColor=22D3EE" /></a>
+<a href="https://www.linkedin.com/in/romany-maged-387081284/"><img src="https://img.shields.io/badge/LINKEDIN-050508?style=for-the-badge&logo=linkedin&logoColor=22D3EE" /></a>
+<a href="https://www.behance.net/romanymaged"><img src="https://img.shields.io/badge/BEHANCE-050508?style=for-the-badge&logo=behance&logoColor=818CF8" /></a>
+<a href="https://www.instagram.com/romany_maged12/"><img src="https://img.shields.io/badge/INSTAGRAM-050508?style=for-the-badge&logo=instagram&logoColor=A78BFA" /></a>
+
+</div>
+
+---
+
+<table>
+<tr>
+<td width="26%" align="center" valign="middle">
+<img src="https://raw.githubusercontent.com/romanymagedshokry/romany_maged12/main/profilee.jpg" width="170" alt="Romany Maged" />
+</td>
+<td width="74%" valign="middle">
+
+## Hey, I'm Romany.
+
+Computer Science & Artificial Intelligence student at **Sphinx University**.
+
+I’m interested in building intelligent applications, exploring cybersecurity, and developing software that solves practical problems. I also enjoy the creative side of technology through UI design and brand identity.
+
+- **Currently exploring:** Machine Learning, AI Engineering, Cybersecurity & Cloud Security
+- **I build with:** Python, C++, JavaScript, SQL and modern web technologies
+- **Creative tools:** Figma, Photoshop & Illustrator
+- **Based in:** Egypt
+
+</td>
+</tr>
+</table>
+
+## 01 / TECH STACK
+
+<p align="left">
+<img src="https://img.shields.io/badge/Python-050508?style=flat-square&logo=python&logoColor=22D3EE" />
+<img src="https://img.shields.io/badge/C%2B%2B-050508?style=flat-square&logo=cplusplus&logoColor=818CF8" />
+<img src="https://img.shields.io/badge/JavaScript-050508?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/HTML5-050508?style=flat-square&logo=html5&logoColor=E34F26" />
+<img src="https://img.shields.io/badge/CSS3-050508?style=flat-square&logo=css3&logoColor=1572B6" />
+<img src="https://img.shields.io/badge/Flask-050508?style=flat-square&logo=flask&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Streamlit-050508?style=flat-square&logo=streamlit&logoColor=FF4B4B" />
+<img src="https://img.shields.io/badge/Scikit--learn-050508?style=flat-square&logo=scikitlearn&logoColor=F7931E" />
+<img src="https://img.shields.io/badge/Pandas-050508?style=flat-square&logo=pandas&logoColor=150458" />
+<img src="https://img.shields.io/badge/NumPy-050508?style=flat-square&logo=numpy&logoColor=4DABCF" />
+<img src="https://img.shields.io/badge/MySQL-050508?style=flat-square&logo=mysql&logoColor=4479A1" />
+<img src="https://img.shields.io/badge/Power_BI-050508?style=flat-square&logo=powerbi&logoColor=F2C811" />
+<img src="https://img.shields.io/badge/Git-050508?style=flat-square&logo=git&logoColor=F05032" />
+<img src="https://img.shields.io/badge/GitHub-050508?style=flat-square&logo=github&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Figma-050508?style=flat-square&logo=figma&logoColor=F24E1E" />
+<img src="https://img.shields.io/badge/Adobe_Creative_Cloud-050508?style=flat-square&logo=adobecreativecloud&logoColor=DA1F26" />
 </p>
 
-**Engineering AI experiences, exploring digital security, and transforming ideas into useful technology.**
+**Focus areas**
 
-</div>
+| AI & Data | Security | Software & Design |
+|:--|:--|:--|
+| Machine Learning · Data Analysis · Visualization · RAG | Ethical Hacking · Network Security · Cloud Security · Security Analysis | Web Development · SQL · UI/UX · Brand Identity |
 
----
-
-## <span style="color:#22D3EE">01.</span> About Me
-
-I'm **Romany Maged**, a Computer Science and Artificial Intelligence student at **Sphinx University**.
-
-My interests include **Artificial Intelligence, AI Model Engineering, Cybersecurity, Software Development, and Data Analytics**. I enjoy combining technical implementation with clear visual storytelling to create practical and engaging digital experiences.
-
-I also work as a freelance designer, focusing on **logo design, brand identity, and visual experiences** using Figma and Adobe Creative Cloud.
-
-<div align="center">
-
-| AI & Intelligent Systems | Cybersecurity | Software & Data |
-|:---:|:---:|:---:|
-| AI model development · Machine Learning | Cloud Security · Network Security | Programming · Web Development |
-| Intelligent applications · RAG | Ethical Hacking · Security Analysis | Data Analytics · SQL |
-
-</div>
-
----
-
-## <span style="color:#22D3EE">02.</span> Technical Skills
+## 02 / SELECTED WORK
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**PROGRAMMING & WEB**
+### 01 — Gas Station Queue Optimization
 
-- Python
-- C++
-- JavaScript
-- HTML5 & CSS3
+Discrete-event simulation for vehicle arrivals, FCFS queues and pump capacity. Compares system performance through waiting time, queue length and utilization.
 
-**DATA ANALYTICS**
+**Python · Flask · JavaScript · Simulation**
 
-- Excel & Power BI
-- Pandas & NumPy
-- Matplotlib
+[↗ Live Demo](https://gas-station-queue-optimization-flas.vercel.app/) &nbsp;·&nbsp; [↗ Repository](https://github.com/romanymagedshokry/Gas-Station-Queue-Optimization)
 
 </td>
 <td width="50%" valign="top">
 
-**DATABASES & DEVELOPMENT**
+### 02 — California House Price Prediction
 
-- SQL Server & MySQL
-- Flask
-- Git & GitHub
-- VS Code
+Interactive machine-learning app for exploring California housing data, predicting house values and evaluating regression models.
 
-**DESIGN & SECURITY**
+**Python · Pandas · Scikit-learn · Streamlit**
 
-- Figma
-- Adobe Photoshop & Illustrator
-- Ethical Hacking
-- Network & Cloud Security
-- Security Analysis
+[↗ Live App](https://housepricepred12.streamlit.app/) &nbsp;·&nbsp; [↗ Repository](https://github.com/habibaalamir-ai/House-Price-Prediction-)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 — Abtsama Al-Dental
+
+Arabic dental clinic website concept presenting services, doctors and appointment information in a responsive interface.
+
+**HTML · CSS · JavaScript**
+
+[↗ Live Demo](https://abtsama-aldntal.netlify.app/) &nbsp;·&nbsp; [↗ Repository](https://github.com/romanymagedshokry/abtsama_aldntal)
+
+</td>
+<td width="50%" valign="top">
+
+### 04 — Nabd | AI for Medical Education
+
+AI-powered learning platform designed to help medical students strengthen clinical reasoning. My contribution focused on AI development and integration.
+
+**Generative AI · RAG · AI Integration**
+
+**Top 20 — GenAI for Education Hackathon 2026 (MCIT & EUI)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 05 — Foodie Heaven
+
+Responsive restaurant website concept with food-menu sections and a clean browsing experience.
+
+**HTML · CSS · JavaScript**
+
+[↗ Live Demo](https://foodieheaven1.netlify.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 06 — Personal Portfolio
+
+A portfolio bringing together my technical projects, skills, certificates and creative design work.
+
+**HTML · CSS · JavaScript**
+
+[↗ Explore Portfolio](https://romanymaged12.vercel.app/)
 
 </td>
 </tr>
 </table>
 
----
+## 03 / DESIGN
 
-## <span style="color:#22D3EE">03.</span> Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Gas Station Queue Optimization
-
-A web-based Discrete-Event Simulation that models vehicle arrivals, FCFS queues, service times, and pump capacity to analyze waiting time and resource utilization.
-
-**Stack:** Python · Flask · JavaScript
-
-[Live Demo ↗](https://gas-station-queue-optimization-flas.vercel.app/) · [Source Code ↗](https://github.com/romanymagedshokry/Gas-Station-Queue-Optimization)
-
-</td>
-<td width="50%" valign="top">
-
-### California House Price Prediction
-
-An interactive machine-learning application for exploring California housing data, predicting house values, and evaluating regression models.
-
-**Stack:** Python · Pandas · Scikit-learn · Streamlit
-
-[Live App ↗](https://housepricepred12.streamlit.app/) · [Source Code ↗](https://github.com/habibaalamir-ai/House-Price-Prediction-)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Abtsama Al-Dental
-
-An Arabic dental clinic website concept with information about doctors, dental services, implants, appointments, and contact details.
-
-**Stack:** HTML · CSS · JavaScript
-
-[Live Demo ↗](https://abtsama-aldntal.netlify.app/) · [Source Code ↗](https://github.com/romanymagedshokry/abtsama_aldntal)
-
-</td>
-<td width="50%" valign="top">
-
-### Foodie Heaven
-
-A responsive restaurant website with food-menu sections and a clean, user-friendly experience.
-
-**Stack:** HTML · CSS · JavaScript
-
-[Live Demo ↗](https://foodieheaven1.netlify.app/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Nabd — AI for Medical Education
-
-An AI-powered platform designed to help medical students strengthen clinical reasoning.
-
-**Contribution:** AI Development & Integration.
-
-**Achievement:** Top 20 — GenAI for Education Hackathon 2026 (MCIT & EUI).
-
-**Focus:** AI · Generative AI · RAG
-
-</td>
-<td width="50%" valign="top">
-
-### Personal Portfolio
-
-A personal website presenting my background, technical skills, selected projects, design work, and certificates.
-
-**Stack:** HTML · CSS · JavaScript
-
-[Visit Portfolio ↗](https://romanymaged12.vercel.app/)
-
-</td>
-</tr>
-</table>
-
----
-
-## <span style="color:#22D3EE">04.</span> Design & Creative Work
-
-Alongside computer science, I create **logo designs, brand identities, and visual branding solutions**. My design workflow includes Figma and Adobe Creative Cloud.
+Technology is also a visual experience. Alongside development, I create **logo concepts, brand identities and digital interfaces** using Figma and Adobe tools.
 
 <div align="center">
 
-<a href="https://www.behance.net/romanymaged"><strong>EXPLORE MY BEHANCE PORTFOLIO ↗</strong></a>
+<a href="https://www.behance.net/romanymaged"><img src="https://img.shields.io/badge/VIEW_MY_DESIGN_WORK-050508?style=for-the-badge&logo=behance&logoColor=818CF8" /></a>
 
 </div>
 
----
+## 04 / HIGHLIGHTS
 
-## <span style="color:#22D3EE">05.</span> Certificates & Achievements
+- **Top 20 — GenAI for Education Hackathon 2026**, organized by MCIT & Egypt University of Informatics, with the Nabd team.
+- **IBM SkillsBuild — Cybersecurity Fundamentals**, October 2026.
 
-- **GenAI for Education Hackathon 2026** — Top 20 achievement with Nabd.
-- **IBM SkillsBuild Cybersecurity Fundamentals** — Certificate issued October 18, 2026.
-
----
-
-## <span style="color:#22D3EE">06.</span> GitHub Activity
+## 05 / GITHUB ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=romanymagedshokry&show_icons=true&hide_border=true&bg_color=050508&title_color=22D3EE&icon_color=818CF8&text_color=A0A0B8" height="165" alt="GitHub stats" />
-
-<img src="https://streak-stats.demolab.com?user=romanymagedshokry&hide_border=true&background=050508&ring=22D3EE&fire=818CF8&currStreakLabel=22D3EE&sideLabels=A0A0B8&dates=64748B" height="165" alt="GitHub streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=romanymagedshokry&show_icons=true&hide_border=true&bg_color=050508&title_color=22D3EE&icon_color=818CF8&text_color=A0A0B8&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://streak-stats.demolab.com?user=romanymagedshokry&hide_border=true&background=050508&ring=22D3EE&fire=818CF8&currStreakLabel=22D3EE&sideLabels=A0A0B8&dates=64748B" alt="GitHub contribution streak" />
 
 </div>
 
----
+## 06 / CURRENTLY
 
-## <span style="color:#22D3EE">07.</span> Current Focus
-
-- Developing practical AI and machine-learning experiences.
+- Building practical AI and machine-learning projects.
 - Strengthening cybersecurity and cloud-security foundations.
-- Building software projects with useful functionality and clear user experiences.
-- Improving data analysis, visualization, and database skills.
+- Improving software engineering and data analysis skills.
+- Exploring the intersection of technology and visual design.
 
 ---
 
-## <span style="color:#22D3EE">07.</span> Let's Connect
-
-I'm always open to learning, collaboration, and opportunities to build useful technology.
-
 <div align="center">
 
-<a href="https://romanymaged12.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/romany-maged-387081284/">LinkedIn</a> &nbsp;·&nbsp;
-<a href="https://www.behance.net/romanymaged">Behance</a> &nbsp;·&nbsp;
-<a href="https://www.instagram.com/romany_maged12/">Instagram</a> &nbsp;·&nbsp;
+### LET'S BUILD SOMETHING USEFUL.
+
 <a href="mailto:romanymagedshokry@gmail.com">romanymagedshokry@gmail.com</a>
 
 <br/><br/>
+
+<a href="https://romanymaged12.vercel.app/">Portfolio</a> ·
+<a href="https://www.linkedin.com/in/romany-maged-387081284/">LinkedIn</a> ·
+<a href="https://www.behance.net/romanymaged">Behance</a> ·
+<a href="https://www.instagram.com/romany_maged12/">Instagram</a>
 
 <sub>Always learning. Always building. Always improving.</sub>
 
