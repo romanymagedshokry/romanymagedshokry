@@ -1,15 +1,21 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050816,45:0B2447,100:00D4FF&height=240&section=header&text=ROMANY%20MAGED&fontSize=56&fontColor=EAFBFF&fontAlignY=42&desc=AI%20MODEL%20ENGINEERING%20%7C%20CYBERSECURITY%20%7C%20SOFTWARE&descSize=14&descAlignY=62&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:020617,25:111C4E,55:312E81,80:075985,100:06B6D4&text=ROMANY%20MAGED&fontColor=E0F7FF&fontSize=64&fontAlignY=40&desc=EXPLORING%20THE%20FUTURE%20THROUGH%20CODE&descAlignY=61&descSize=16&animation=fadeIn" width="100%" />
 
-<br/>
-
-<a href="https://romanymaged12.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00D4FF?style=for-the-badge&logo=vercel&logoColor=07111F" /></a>
-<a href="mailto:romanymagedshokry@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/romanymagedshokry"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=67E8F9&center=true&vCenter=true&width=720&lines=AI+MODEL+ENGINEERING;CYBERSECURITY+%26+CLOUD+SECURITY;SOFTWARE+DEVELOPMENT+%26+DATA+ANALYTICS;BUILDING+IDEAS+INTO+REAL+PROJECTS" alt="Animated typing roles" />
 
 <br/><br/>
-<em>Engineering AI experiences, exploring digital security, and transforming ideas into useful technology.</em>
+
+<a href="https://romanymaged12.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=020617" /></a>
+<a href="mailto:romanymagedshokry@gmail.com"><img src="https://img.shields.io/badge/CONTACT-312E81?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/romanymagedshokry"><img src="https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<br/><br/>
+
+*Engineering AI experiences, exploring digital security, and transforming ideas into useful technology.*
+
+<img src="https://komarev.com/ghpvc/?username=romanymagedshokry&style=for-the-badge&color=0891B2&label=PROFILE+VISITS" />
+
 </div>
 
 ---
@@ -18,28 +24,28 @@
 <tr>
 <td width="58%" valign="top">
 
-### ABOUT ME
+### 🌌 TRANSMISSION / ABOUT ME
 
 I'm **Romany Maged**, a Computer Science student at **Sphinx University**, Faculty of Computers, Information and Artificial Intelligence.
 
-My interests span **AI Model Engineering, Artificial Intelligence, Cybersecurity, Software Development, and Data Analytics**. I enjoy taking ideas from technical implementation to useful, clearly presented experiences.
+My interests span **AI Model Engineering, Artificial Intelligence, Cybersecurity, Software Development, and Data Analytics**. I enjoy turning technical ideas into practical applications and presenting them through clear, engaging experiences.
 
 - 🎓 Computer Science Student — Sphinx University
-- 🧠 Interested in AI engineering and intelligent applications
-- 🔐 Exploring Cloud Security and secure digital systems
-- 📊 Working with data analysis and SQL
+- 🤖 Interested in AI engineering and intelligent applications
+- 🛡️ Exploring Cloud Security and secure digital systems
+- 📊 Working with data analysis, visualization, and SQL
 - 🎨 Freelance designer focused on logo branding and brand identity
 
 </td>
 <td width="42%" valign="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=romanymagedshokry&show_icons=true&hide_border=true&bg_color=0B1220&title_color=00D4FF&icon_color=7C9CFF&text_color=E6EDF3&rank_icon=github" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api?username=romanymagedshokry&show_icons=true&hide_border=true&bg_color=050B1A&title_color=67E8F9&icon_color=A78BFA&text_color=DBEAFE&rank_icon=github" width="100%" />
 
 </td>
 </tr>
 </table>
 
-## / AREAS & TOOLKIT
+## 🪐 TECH UNIVERSE
 
 <div align="center">
 
@@ -53,15 +59,15 @@ My interests span **AI Model Engineering, Artificial Intelligence, Cybersecurity
 
 **DEVELOPMENT & DESIGN**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,flask,photoshop,illustrator" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,flask,ps,ai" />
 
 </div>
 
-**Also working with:** Excel · Power BI · Matplotlib · SQL Server · Ethical Hacking · Network Security · Cloud Security · Security Analysis · Adobe Creative Cloud.
+<sub>Also working with: Excel · Power BI · Matplotlib · SQL Server · Ethical Hacking · Network Security · Cloud Security · Security Analysis · Adobe Creative Cloud.</sub>
 
 ---
 
-## / SELECTED PROJECTS
+## 🚀 MISSIONS / SELECTED PROJECTS
 
 <table>
 <tr>
@@ -75,7 +81,7 @@ A web-based discrete-event simulation for analyzing vehicle arrivals, FCFS queue
 
 Python · Flask · JavaScript
 
-<a href="https://github.com/romanymagedshokry/Gas-Station-Queue-Optimization">VIEW PROJECT ↗</a>
+<a href="https://github.com/romanymagedshokry/Gas-Station-Queue-Optimization">OPEN PROJECT ↗</a>
 
 </td>
 <td width="50%" valign="top">
@@ -88,6 +94,8 @@ An AI-powered platform designed to help medical students strengthen clinical rea
 
 **Role:** AI Development & Integration.
 
+AI · Generative AI · RAG
+
 </td>
 </tr>
 <tr>
@@ -99,7 +107,7 @@ A machine-learning project focused on California housing price prediction and mo
 
 Python · Pandas · Scikit-learn · Streamlit
 
-<a href="https://github.com/habibaalamir-ai/House-Price-Prediction-">VIEW PROJECT ↗</a>
+<a href="https://github.com/habibaalamir-ai/House-Price-Prediction-">OPEN PROJECT ↗</a>
 
 </td>
 <td width="50%" valign="top">
@@ -118,7 +126,7 @@ HTML · CSS · JavaScript
 
 ---
 
-## / DESIGN WORK
+## 🎨 CREATIVE LAB
 
 Alongside computer science, I create **logo designs, brand identities, and visual experiences** using Figma and Adobe Creative Cloud.
 
@@ -126,40 +134,40 @@ Alongside computer science, I create **logo designs, brand identities, and visua
 
 ---
 
-## / CERTIFICATES & ACHIEVEMENTS
+## 🏆 ACHIEVEMENTS / CERTIFICATES
 
 - **GenAI for Education Hackathon 2026** — Top 20 achievement.
 - **IBM SkillsBuild Cybersecurity Fundamentals** — Certificate issued October 18, 2026.
 
 ---
 
-## / GITHUB ANALYTICS
+## 📡 GITHUB TELEMETRY
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=romanymagedshokry&layout=compact&hide_border=true&bg_color=0B1220&title_color=00D4FF&text_color=E6EDF3" height="155" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=romanymagedshokry&layout=compact&hide_border=true&bg_color=050B1A&title_color=67E8F9&text_color=DBEAFE" height="155" />
 
-<img src="https://streak-stats.demolab.com?user=romanymagedshokry&hide_border=true&background=0B1220&ring=00D4FF&fire=7C9CFF&currStreakLabel=E6EDF3&sideLabels=E6EDF3&dates=8B949E" height="155" />
+<img src="https://streak-stats.demolab.com?user=romanymagedshokry&hide_border=true&background=050B1A&ring=22D3EE&fire=A78BFA&currStreakLabel=E0F2FE&sideLabels=DBEAFE&dates=94A3B8" height="155" />
 
 </div>
 
 ---
 
-## / CURRENT FOCUS
+## 🛰️ CURRENT ORBIT
 
 - Developing practical AI and machine-learning experiences.
 - Strengthening cybersecurity and cloud-security foundations.
-- Building software projects that combine functionality with clear user experiences.
+- Building software projects with useful functionality and clear user experiences.
 - Improving data analysis, visualization, and database skills.
 
 <div align="center">
 
-### LET'S BUILD SOMETHING USEFUL.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=THANKS+FOR+VISITING+MY+SPACE;LET'S+BUILD+SOMETHING+USEFUL." alt="Animated closing message" />
 
-Open to learning, collaboration, and opportunities to create impactful technology.
-
-<a href="https://romanymaged12.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-00D4FF?style=for-the-badge&logo=vercel&logoColor=07111F" /></a>
+<a href="https://romanymaged12.vercel.app/"><img src="https://img.shields.io/badge/ENTER%20MY%20PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=020617" /></a>
 
 <br/><br/>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,55:0B2447,100:050816&height=110&section=footer" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:06B6D4,35:312E81,70:111C4E,100:020617" width="100%" />
+
 </div>
