@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:020617,25:111C4E,55:312E81,80:075985,100:06B6D4&text=ROMANY%20MAGED&fontColor=E0F7FF&fontSize=64&fontAlignY=40&desc=EXPLORING%20THE%20FUTURE%20THROUGH%20CODE&descAlignY=61&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/main/assets/space-header.svg" width="100%" alt="Animated 3D space hero" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=67E8F9&center=true&vCenter=true&width=720&lines=AI+MODEL+ENGINEERING;CYBERSECURITY+%26+CLOUD+SECURITY;SOFTWARE+DEVELOPMENT+%26+DATA+ANALYTICS;BUILDING+IDEAS+INTO+REAL+PROJECTS" alt="Animated typing roles" />
 
@@ -12,13 +12,6 @@
 <a href="https://www.instagram.com/romany_maged12"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="mailto:romanymagedshokry@gmail.com"><img src="https://img.shields.io/badge/CONTACT-312E81?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-
-<br/>
-
-<img src="https://img.shields.io/badge/AI%20ENGINEERING-111C4E?style=for-the-badge&logo=openai&logoColor=67E8F9" />
-<img src="https://img.shields.io/badge/CYBERSECURITY-111C4E?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
-<img src="https://img.shields.io/badge/PYTHON-111C4E?style=for-the-badge&logo=python&logoColor=FFD43B" />
-<img src="https://img.shields.io/badge/BUILDING%20IN%20PUBLIC-111C4E?style=for-the-badge&logo=github&logoColor=white" />
 
 <br/><br/>
 
@@ -141,7 +134,7 @@ HTML · CSS · JavaScript
 
 <a href="https://foodieheaven1.netlify.app/"><img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo" /></a>
 
-<a href="https://github.com/">SOURCE CODE ↗</a>
+
 
 </td>
 </tr>
@@ -202,16 +195,6 @@ Alongside computer science, I create **logo designs, brand identities, and visua
 
 </div>
 
-
----
-
-## 🐍 CONTRIBUTION GALAXY
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%" />
-
-</div>
 
 ---
 
