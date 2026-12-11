@@ -4,17 +4,11 @@
 
 <br/><br/>
 
-<br/><br/>
-
 *Engineering AI experiences, exploring digital security, and transforming ideas into useful technology.*
 
 </div>
 
 ---
-
-<table>
-<tr>
-<td width="58%" valign="top">
 
 <div align="center">
 
@@ -34,12 +28,7 @@ My interests span **Artificial Intelligence, AI Model Engineering, Cybersecurity
 - 📊 Working with data analysis, visualization, and SQL
 - 🎨 Freelance designer focused on logo branding and brand identity
 
-</td>
-<td width="42%" valign="center">
 
-</td>
-</tr>
-</table>
 
 <div align="center">
 
@@ -89,7 +78,7 @@ A web-based discrete-event simulation for analyzing vehicle arrivals, FCFS queue
 
 Python · Flask · JavaScript
 
-<a href="https://github.com/romanymagedshokry/Gas-Station-Queue-Optimization">SOURCE CODE ↗</a>
+[Live Demo](https://gas-station-queue-optimization-flas.vercel.app/) · [Source Code](https://github.com/romanymagedshokry/Gas-Station-Queue-Optimization)
 
 </td>
 <td width="50%" valign="top">
@@ -100,7 +89,7 @@ An interactive machine-learning application for exploring California housing dat
 
 Python · Pandas · Scikit-learn · Streamlit
 
-<a href="https://github.com/habibaalamir-ai/House-Price-Prediction-">SOURCE CODE ↗</a>
+[Live App](https://housepricepred12.streamlit.app/) · [Source Code](https://github.com/habibaalamir-ai/House-Price-Prediction-)
 
 </td>
 </tr>
@@ -113,7 +102,7 @@ An Arabic dental clinic website concept with pages for doctors, dental services,
 
 HTML · CSS · JavaScript
 
-<a href="https://github.com/romanymagedshokry/abtsama_aldntal">SOURCE CODE ↗</a>
+[Live Demo](https://abtsama-aldntal.netlify.app/) · [Source Code](https://github.com/romanymagedshokry/abtsama_aldntal)
 
 </td>
 <td width="50%" valign="top">
@@ -123,6 +112,8 @@ HTML · CSS · JavaScript
 A responsive restaurant website with elegant food-menu sections and a clean, user-friendly experience.
 
 HTML · CSS · JavaScript
+
+[Live Demo](https://foodieheaven1.netlify.app/)
 
 </td>
 </tr>
@@ -147,6 +138,8 @@ AI · Generative AI · RAG
 A personal website presenting my background, technical skills, selected projects, design work, and certificates.
 
 HTML · CSS · JavaScript
+
+[Open Portfolio](https://romanymaged12.vercel.app/)
 
 </td>
 </tr>
@@ -179,6 +172,8 @@ Alongside computer science, I create **logo designs, brand identities, and visua
 
 <div align="center">
 
+[Explore my designs on Behance](https://www.behance.net/romanymaged)
+
 </div>
 
 ---
@@ -191,9 +186,7 @@ Alongside computer science, I create **logo designs, brand identities, and visua
 
 ## 📡 GITHUB TELEMETRY
 
-<div align="center">
-
-</div>
+Explore my repositories, recent commits, and contributions on [GitHub](https://github.com/romanymagedshokry?tab=repositories).
 
 ---
 
