@@ -81,7 +81,9 @@ A web-based discrete-event simulation for analyzing vehicle arrivals, FCFS queue
 
 Python · Flask · JavaScript
 
-<a href="https://github.com/romanymagedshokry/Gas-Station-Queue-Optimization">OPEN PROJECT ↗</a>
+<a href="https://gas-station-queue-optimization-flas.vercel.app/"><img src="https://img.shields.io/badge/🚀%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=vercel&logoColor=020617" /></a>
+
+<a href="https://github.com/romanymagedshokry/Gas-Station-Queue-Optimization">SOURCE CODE ↗</a>
 
 </td>
 <td width="50%" valign="top">
