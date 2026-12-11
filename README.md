@@ -109,7 +109,9 @@ A machine-learning project focused on California housing price prediction and mo
 
 Python · Pandas · Scikit-learn · Streamlit
 
-<a href="https://github.com/habibaalamir-ai/House-Price-Prediction-">OPEN PROJECT ↗</a>
+<a href="https://housepricepred12.streamlit.app/"><img src="https://img.shields.io/badge/🏠%20LIVE%20APP-06B6D4?style=for-the-badge&logo=streamlit&logoColor=white" /></a>
+
+<a href="https://github.com/habibaalamir-ai/House-Price-Prediction-">SOURCE CODE ↗</a>
 
 </td>
 <td width="50%" valign="top">
