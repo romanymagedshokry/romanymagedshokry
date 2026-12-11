@@ -1,23 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/main/assets/space-header.svg" width="100%" alt="Animated 3D space hero" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=67E8F9&center=true&vCenter=true&width=720&lines=AI+MODEL+ENGINEERING;CYBERSECURITY+%26+CLOUD+SECURITY;SOFTWARE+DEVELOPMENT+%26+DATA+ANALYTICS;BUILDING+IDEAS+INTO+REAL+PROJECTS" alt="Animated typing roles" />
+<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/main/assets/space-header.svg" width="100%" alt="Romany Maged — 3D space universe" />
 
 <br/><br/>
-
-<a href="https://romanymaged12.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=020617" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/romany-maged-387081284"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.behance.net/romanymaged"><img src="https://img.shields.io/badge/BEHANCE-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
-<a href="https://www.instagram.com/romany_maged12"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="mailto:romanymagedshokry@gmail.com"><img src="https://img.shields.io/badge/CONTACT-312E81?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
 
 <br/><br/>
 
 *Engineering AI experiences, exploring digital security, and transforming ideas into useful technology.*
-
-<img src="https://komarev.com/ghpvc/?username=romanymagedshokry&style=for-the-badge&color=0891B2&label=PROFILE+VISITS" alt="Profile visits" />
 
 </div>
 
@@ -26,6 +15,12 @@
 <table>
 <tr>
 <td width="58%" valign="top">
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/main/assets/space-about.svg" width="100%" alt="TRANSMISSION / ABOUT ME" />
+
+</div>
 
 ### 🌌 TRANSMISSION / ABOUT ME
 
@@ -42,11 +37,15 @@ My interests span **Artificial Intelligence, AI Model Engineering, Cybersecurity
 </td>
 <td width="42%" valign="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=romanymagedshokry&show_icons=true&hide_border=true&bg_color=050B1A&title_color=67E8F9&icon_color=A78BFA&text_color=DBEAFE&rank_icon=github" width="100%" alt="GitHub statistics" />
-
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/main/assets/space-skills.svg" width="100%" alt="TECH UNIVERSE" />
+
+</div>
 
 ## 🪐 TECH UNIVERSE
 
@@ -54,28 +53,27 @@ My interests span **Artificial Intelligence, AI Model Engineering, Cybersecurity
 
 **PROGRAMMING & WEB**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" alt="Python C++ JavaScript HTML CSS" />
+**Python** · **C++** · **JavaScript** · **HTML5** · **CSS3**
 
 **DATA & DATABASES**
 
-<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
-
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=plotly&logoColor=white" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI" />
-<img src="https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white" alt="Excel" />
+**MySQL**
 
 **DEVELOPMENT & DESIGN**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,flask,ps,ai" alt="Git GitHub VS Code Figma Flask Photoshop Illustrator" />
+**Git** · **GitHub** · **VS Code** · **Figma** · **Flask** · **Photoshop** · **Illustrator**
 
 </div>
 
 <sub>Also exploring: Ethical Hacking · Network Security · Cloud Security · Security Analysis · UI/UX Design · Logo Branding · Adobe Creative Cloud.</sub>
 
 ---
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/main/assets/space-projects.svg" width="100%" alt="MISSIONS / SELECTED PROJECTS" />
+
+</div>
 
 ## 🚀 MISSIONS / SELECTED PROJECTS
 
@@ -91,8 +89,6 @@ A web-based discrete-event simulation for analyzing vehicle arrivals, FCFS queue
 
 Python · Flask · JavaScript
 
-<a href="https://gas-station-queue-optimization-flas.vercel.app/"><img src="https://img.shields.io/badge/🚀%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=vercel&logoColor=020617" alt="Live Demo" /></a>
-
 <a href="https://github.com/romanymagedshokry/Gas-Station-Queue-Optimization">SOURCE CODE ↗</a>
 
 </td>
@@ -103,8 +99,6 @@ Python · Flask · JavaScript
 An interactive machine-learning application for exploring California housing data, predicting house values, and evaluating regression models.
 
 Python · Pandas · Scikit-learn · Streamlit
-
-<a href="https://housepricepred12.streamlit.app/"><img src="https://img.shields.io/badge/🏠%20LIVE%20APP-06B6D4?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live App" /></a>
 
 <a href="https://github.com/habibaalamir-ai/House-Price-Prediction-">SOURCE CODE ↗</a>
 
@@ -119,8 +113,6 @@ An Arabic dental clinic website concept with pages for doctors, dental services,
 
 HTML · CSS · JavaScript
 
-<a href="https://abtsama-aldntal.netlify.app/"><img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo" /></a>
-
 <a href="https://github.com/romanymagedshokry/abtsama_aldntal">SOURCE CODE ↗</a>
 
 </td>
@@ -131,10 +123,6 @@ HTML · CSS · JavaScript
 A responsive restaurant website with elegant food-menu sections and a clean, user-friendly experience.
 
 HTML · CSS · JavaScript
-
-<a href="https://foodieheaven1.netlify.app/"><img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Demo" /></a>
-
-
 
 </td>
 </tr>
@@ -160,13 +148,17 @@ A personal website presenting my background, technical skills, selected projects
 
 HTML · CSS · JavaScript
 
-<a href="https://romanymaged12.vercel.app/"><img src="https://img.shields.io/badge/OPEN%20PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=020617" alt="Open Portfolio" /></a>
-
 </td>
 </tr>
 </table>
 
 ---
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/main/assets/space-achievements.svg" width="100%" alt="ACHIEVEMENTS / CERTIFICATES" />
+
+</div>
 
 ## 🏆 ACHIEVEMENTS / CERTIFICATES
 
@@ -175,28 +167,41 @@ HTML · CSS · JavaScript
 
 ---
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/main/assets/space-creative.svg" width="100%" alt="CREATIVE LAB" />
+
+</div>
+
 ## 🎨 CREATIVE LAB
 
 Alongside computer science, I create **logo designs, brand identities, and visual experiences** using Figma and Adobe Creative Cloud.
 
 <div align="center">
-<a href="https://www.behance.net/romanymaged"><img src="https://img.shields.io/badge/EXPLORE%20MY%20DESIGNS-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance Portfolio" /></a>
+
 </div>
 
 ---
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/main/assets/space-telemetry.svg" width="100%" alt="GITHUB TELEMETRY" />
+
+</div>
 
 ## 📡 GITHUB TELEMETRY
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=romanymagedshokry&layout=compact&hide_border=true&bg_color=050B1A&title_color=67E8F9&text_color=DBEAFE" height="155" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=romanymagedshokry&hide_border=true&background=050B1A&ring=22D3EE&fire=A78BFA&currStreakLabel=E0F2FE&sideLabels=DBEAFE&dates=94A3B8" height="155" alt="GitHub streak" />
-
 </div>
 
-
 ---
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/main/assets/space-orbit.svg" width="100%" alt="CURRENT ORBIT" />
+
+</div>
 
 ## 🛰️ CURRENT ORBIT
 
@@ -207,12 +212,6 @@ Alongside computer science, I create **logo designs, brand identities, and visua
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=THANKS+FOR+VISITING+MY+SPACE;LET'S+BUILD+SOMETHING+USEFUL." alt="Closing message" />
-
-<a href="https://romanymaged12.vercel.app/"><img src="https://img.shields.io/badge/ENTER%20MY%20PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=020617" alt="Portfolio" /></a>
-
 <br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:06B6D4,35:312E81,70:111C4E,100:020617" width="100%" />
 
 </div>
