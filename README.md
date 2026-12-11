@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/main/assets/portfolio-banner.svg" width="100%" alt="Romany Maged — portfolio banner" />
+<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/main/assets/portfolio-banner.svg" width="100%" alt="Romany Maged — animated portfolio banner" />
+
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=19&duration=2600&pause=850&color=22D3EE&center=true&vCenter=true&width=850&lines=AI+MODEL+ENGINEERING;CYBERSECURITY+%26+CLOUD+SECURITY;SOFTWARE+DEVELOPMENT;DATA+ANALYTICS+%26+VISUALIZATION;BUILDING+IDEAS+INTO+USEFUL+TECHNOLOGY" alt="Animated roles" />
 
 <p>
   <a href="https://romanymaged12.vercel.app/"><strong>PORTFOLIO</strong></a>
@@ -182,7 +184,19 @@ Alongside computer science, I create **logo designs, brand identities, and visua
 
 ---
 
-## <span style="color:#22D3EE">06.</span> Current Focus
+## <span style="color:#22D3EE">06.</span> GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=romanymagedshokry&show_icons=true&hide_border=true&bg_color=050508&title_color=22D3EE&icon_color=818CF8&text_color=A0A0B8" height="165" alt="GitHub stats" />
+
+<img src="https://streak-stats.demolab.com?user=romanymagedshokry&hide_border=true&background=050508&ring=22D3EE&fire=818CF8&currStreakLabel=22D3EE&sideLabels=A0A0B8&dates=64748B" height="165" alt="GitHub streak" />
+
+</div>
+
+---
+
+## <span style="color:#22D3EE">07.</span> Current Focus
 
 - Developing practical AI and machine-learning experiences.
 - Strengthening cybersecurity and cloud-security foundations.
