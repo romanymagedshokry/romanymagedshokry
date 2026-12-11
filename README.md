@@ -12,6 +12,14 @@
 <a href="https://www.instagram.com/romany_maged12"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="mailto:romanymagedshokry@gmail.com"><img src="https://img.shields.io/badge/CONTACT-312E81?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
+
+<br/>
+
+<img src="https://img.shields.io/badge/AI%20ENGINEERING-111C4E?style=for-the-badge&logo=openai&logoColor=67E8F9" />
+<img src="https://img.shields.io/badge/CYBERSECURITY-111C4E?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
+<img src="https://img.shields.io/badge/PYTHON-111C4E?style=for-the-badge&logo=python&logoColor=FFD43B" />
+<img src="https://img.shields.io/badge/BUILDING%20IN%20PUBLIC-111C4E?style=for-the-badge&logo=github&logoColor=white" />
+
 <br/><br/>
 
 *Engineering AI experiences, exploring digital security, and transforming ideas into useful technology.*
@@ -191,6 +199,17 @@ Alongside computer science, I create **logo designs, brand identities, and visua
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=romanymagedshokry&layout=compact&hide_border=true&bg_color=050B1A&title_color=67E8F9&text_color=DBEAFE" height="155" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=romanymagedshokry&hide_border=true&background=050B1A&ring=22D3EE&fire=A78BFA&currStreakLabel=E0F2FE&sideLabels=DBEAFE&dates=94A3B8" height="155" alt="GitHub streak" />
+
+</div>
+
+
+---
+
+## 🐍 CONTRIBUTION GALAXY
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/romanymagedshokry/romanymagedshokry/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%" />
 
 </div>
 
